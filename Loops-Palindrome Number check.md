@@ -16,21 +16,20 @@ To write a Python program that checks whether a given number is a **palindrome**
    - Else, print that it is not a palindrome.
 
 ## 🧾 Program
-
-num = int(input("Enter a number: "))
+~~~
+num = int(input())
 temp = num
 rev = 0
-
 while temp > 0:
     rev = (10 * rev) + temp % 10
     temp = temp // 10
-
 if rev == num:
-    print(num, "is a palindrome")
+    print("Palindrome")
 else:
-    print(num, "is not a palindrome")
+    print("Not Palindrome")
+~~~
 ## Output
-Enter a number: 121
-121 is a palindrome
+<img width="552" height="70" alt="image" src="https://github.com/user-attachments/assets/864caded-0c0b-42be-a055-8e5243ffc0ae" />
+
 ## Result
-Thus, the Python program to check whether a given number is a palindrome using a while loop was executed successfully and the output was verified.
+Thus the Given Program is Successfully Done
