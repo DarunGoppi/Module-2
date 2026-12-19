@@ -9,17 +9,14 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
-
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+~~~
+a = int(input())
+b = int(input())
 f = lambda a, b: a + b
-print("Sum:", f(a, b))
-
+print(f(a, b))
+~~~
 ## Output
-
-Enter first number: 12
-Enter second number: 8
-Sum: 20
+<img width="537" height="95" alt="image" src="https://github.com/user-attachments/assets/87fdd246-e7c9-4056-b225-7b56376b1419" />
 
 ## Result
-Thus, the Python program to add two numbers using a lambda function was executed successfully and the output was verified.
+Thus the Given Program is Successfully Done
